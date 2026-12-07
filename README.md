@@ -5,7 +5,7 @@
 
 
 # 💫 About Me:
-🎮 I’m currently working on LingSix Application<br><br>📖 I’m currently learning n8n <br><br>📫 How to reach me pattranith.ruangrotch@gmail.com
+🎮 I’m currently working on EV Charging App<br><br>📖 I’m currently learning n8n.<br><br>📫 How to reach me pattranith.ruangrotch@gmail.com
 
 
 ## 🌐 Socials:
